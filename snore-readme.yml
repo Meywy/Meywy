@@ -1,0 +1,11 @@
+style: oled # Options: default, oled, retro
+
+cards:
+  languages:
+    enabled: true
+  contributions:
+    enabled: true
+  weekly:
+    enabled: true
+  streaks:
+    enabled: true

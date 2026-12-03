@@ -17,4 +17,7 @@ jobs:
       - name: README
         uses: pedrocatalao/github-cool-readme@v1
         with:
+          token: ${{ secrets.CARDS_TOKEN }}
+        env:
           CARDS_TOKEN: ${{ secrets.CARDS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.CARDS_TOKEN }}

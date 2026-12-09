@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 400 195" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">Weekly rhythm</title>
-<desc id="desc">Contributions per weekday over the last 12 months (433 in total): Mon 64, Tue 37, Wed 81, Thu 111, Fri 35, Sat 42, Sun 63. Busiest: Thu. Quietest: Fri. On weekdays: 76%.</desc>
+<desc id="desc">Contributions per weekday over the last 12 months (467 in total): Mon 64, Tue 71, Wed 81, Thu 111, Fri 35, Sat 42, Sun 63. Busiest: Thu. Quietest: Fri. On weekdays: 78%.</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; }
   .label { font-size: 14px; }
@@ -25,7 +25,7 @@
 <text x="20" y="28" class="col">WEEKLY RHYTHM</text>
 <line x1="20" y1="166.5" x2="240" y2="166.5" stroke="#d1d9e0"/>
 <path class="rise" style="animation-delay: 200ms" d="M26.714285714285715 166V105.42342342342343Q26.714285714285715 101.42342342342343 30.714285714285715 101.42342342342343H40.714285714285715Q44.714285714285715 101.42342342342343 44.714285714285715 105.42342342342343V166Z" fill="#30a14e"/><text x="35.714285714285715" y="184" text-anchor="middle" class="small secondary">Mon</text>
-<path class="rise" style="animation-delay: 260ms" d="M58.142857142857146 166V132.66666666666669Q58.142857142857146 128.66666666666669 62.142857142857146 128.66666666666669H72.14285714285714Q76.14285714285714 128.66666666666669 76.14285714285714 132.66666666666669V166Z" fill="#40c463"/><text x="67.14285714285714" y="184" text-anchor="middle" class="small secondary">Tue</text>
+<path class="rise" style="animation-delay: 260ms" d="M58.142857142857146 166V98.36036036036036Q58.142857142857146 94.36036036036036 62.142857142857146 94.36036036036036H72.14285714285714Q76.14285714285714 94.36036036036036 76.14285714285714 98.36036036036036V166Z" fill="#30a14e"/><text x="67.14285714285714" y="184" text-anchor="middle" class="small secondary">Tue</text>
 <path class="rise" style="animation-delay: 320ms" d="M89.57142857142857 166V88.27027027027027Q89.57142857142857 84.27027027027027 93.57142857142857 84.27027027027027H103.57142857142857Q107.57142857142857 84.27027027027027 107.57142857142857 88.27027027027027V166Z" fill="#30a14e"/><text x="98.57142857142857" y="184" text-anchor="middle" class="small secondary">Wed</text>
 <path class="rise" style="animation-delay: 380ms" d="M120.99999999999999 166V58Q120.99999999999999 54 124.99999999999999 54H135Q139 54 139 58V166Z" fill="#216e39"/><text x="130" y="184" text-anchor="middle" class="small secondary">Thu</text>
 <path class="rise" style="animation-delay: 440ms" d="M152.42857142857144 166V134.68468468468467Q152.42857142857144 130.68468468468467 156.42857142857144 130.68468468468467H166.42857142857144Q170.42857142857144 130.68468468468467 170.42857142857144 134.68468468468467V166Z" fill="#40c463"/><text x="161.42857142857144" y="184" text-anchor="middle" class="small secondary">Fri</text>
@@ -33,5 +33,5 @@
 <path class="rise" style="animation-delay: 560ms" d="M215.28571428571428 166V106.43243243243244Q215.28571428571428 102.43243243243244 219.28571428571428 102.43243243243244H229.28571428571428Q233.28571428571428 102.43243243243244 233.28571428571428 106.43243243243244V166Z" fill="#30a14e"/><text x="224.28571428571428" y="184" text-anchor="middle" class="small secondary">Sun</text>
 <g transform="translate(258 46)"><g class="fade" style="animation-delay: 470ms"><text y="11" class="small secondary">Busiest day · 111</text><text y="34" style="font-size: 20px; font-weight: 700;">Thursday</text></g></g>
 <g transform="translate(258 92)"><g class="fade" style="animation-delay: 560ms"><text y="11" class="small secondary">Quietest day · 35</text><text y="34" style="font-size: 20px; font-weight: 700;">Friday</text></g></g>
-<g transform="translate(258 138)"><g class="fade" style="animation-delay: 650ms"><text y="11" class="small secondary">On weekdays</text><text y="34" style="font-size: 20px; font-weight: 700;">76%</text></g></g>
+<g transform="translate(258 138)"><g class="fade" style="animation-delay: 650ms"><text y="11" class="small secondary">On weekdays</text><text y="34" style="font-size: 20px; font-weight: 700;">78%</text></g></g>
 </svg>

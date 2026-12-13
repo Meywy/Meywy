@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="219" viewBox="0 0 400 195" fill="none" role="img" aria-labelledby="title desc">
 <title id="title">Weekly rhythm</title>
-<desc id="desc">Contributions per weekday over the last 12 months (518 in total): Mon 53, Tue 75, Wed 93, Thu 121, Fri 62, Sat 54, Sun 60. Busiest: Thu. Quietest: Mon. On weekdays: 78%.</desc>
+<desc id="desc">Contributions per weekday over the last 12 months (521 in total): Mon 53, Tue 75, Wed 93, Thu 121, Fri 62, Sat 54, Sun 63. Busiest: Thu. Quietest: Mon. On weekdays: 78%.</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
   .label { font-size: 14px; }
@@ -30,7 +30,7 @@
 <path class="rise" style="animation-delay: 380ms" d="M120.99999999999999 166V58Q120.99999999999999 54 124.99999999999999 54H135Q139 54 139 58V166Z" fill="#39d353"/><text x="130" y="184" text-anchor="middle" class="small secondary">Thu</text>
 <path class="rise" style="animation-delay: 440ms" d="M152.42857142857144 166V112.61157024793388Q152.42857142857144 108.61157024793388 156.42857142857144 108.61157024793388H166.42857142857144Q170.42857142857144 108.61157024793388 170.42857142857144 112.61157024793388V166Z" fill="#26a641"/><text x="161.42857142857144" y="184" text-anchor="middle" class="small secondary">Fri</text>
 <path class="rise" style="animation-delay: 500ms" d="M183.85714285714286 166V120.01652892561984Q183.85714285714286 116.01652892561984 187.85714285714286 116.01652892561984H197.85714285714286Q201.85714285714286 116.01652892561984 201.85714285714286 120.01652892561984V166Z" fill="#006d32"/><text x="192.85714285714286" y="184" text-anchor="middle" class="small secondary">Sat</text>
-<path class="rise" style="animation-delay: 560ms" d="M215.28571428571428 166V114.46280991735537Q215.28571428571428 110.46280991735537 219.28571428571428 110.46280991735537H229.28571428571428Q233.28571428571428 110.46280991735537 233.28571428571428 114.46280991735537V166Z" fill="#006d32"/><text x="224.28571428571428" y="184" text-anchor="middle" class="small secondary">Sun</text>
+<path class="rise" style="animation-delay: 560ms" d="M215.28571428571428 166V111.68595041322314Q215.28571428571428 107.68595041322314 219.28571428571428 107.68595041322314H229.28571428571428Q233.28571428571428 107.68595041322314 233.28571428571428 111.68595041322314V166Z" fill="#26a641"/><text x="224.28571428571428" y="184" text-anchor="middle" class="small secondary">Sun</text>
 <g transform="translate(258 46)"><g class="fade" style="animation-delay: 470ms"><text y="11" class="small secondary">Busiest day · 121</text><text y="34" style="font-size: 20px; font-weight: 700;">Thursday</text></g></g>
 <g transform="translate(258 92)"><g class="fade" style="animation-delay: 560ms"><text y="11" class="small secondary">Quietest day · 53</text><text y="34" style="font-size: 20px; font-weight: 700;">Monday</text></g></g>
 <g transform="translate(258 138)"><g class="fade" style="animation-delay: 650ms"><text y="11" class="small secondary">On weekdays</text><text y="34" style="font-size: 20px; font-weight: 700;">78%</text></g></g>

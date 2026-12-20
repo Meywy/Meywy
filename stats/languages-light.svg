@@ -22,7 +22,7 @@
 <rect x="0.5" y="0.5" width="399" height="194" rx="6" fill="none" stroke="none"/>
 <text x="20" y="28" class="col">MOST USED LANGUAGES</text>
 <mask id="bar"><rect class="grow" x="20" y="48" width="360" height="10" rx="5" fill="#fff"/></mask>
-<g mask="url(#bar)"><rect x="20.00" y="48" width="86.12" height="10" fill="#A97BFF"/><rect x="108.12" y="48" width="46.17" height="10" fill="#dea584"/><rect x="156.29" y="48" width="33.17" height="10" fill="#3178c6"/><rect x="191.47" y="48" width="29.08" height="10" fill="#f1e05a"/><rect x="222.55" y="48" width="27.04" height="10" fill="#f34b7d"/><rect x="251.59" y="48" width="128.41" height="10" fill="#8c959f"/></g>
+<g mask="url(#bar)"><rect x="20.00" y="48" width="86.12" height="10" fill="#A97BFF"/><rect x="108.12" y="48" width="46.17" height="10" fill="#dea584"/><rect x="156.29" y="48" width="33.17" height="10" fill="#3178c6"/><rect x="191.46" y="48" width="29.08" height="10" fill="#f1e05a"/><rect x="222.55" y="48" width="27.04" height="10" fill="#f34b7d"/><rect x="251.59" y="48" width="128.41" height="10" fill="#8c959f"/></g>
 <g transform="translate(20 84)"><g class="fade" style="animation-delay: 200ms"><circle cx="5" cy="6" r="5" fill="#A97BFF"/><text x="16" y="11" class="label">Kotlin <tspan class="secondary">24.6%</tspan></text></g></g>
 <g transform="translate(200 84)"><g class="fade" style="animation-delay: 270ms"><circle cx="5" cy="6" r="5" fill="#dea584"/><text x="16" y="11" class="label">Rust <tspan class="secondary">13.2%</tspan></text></g></g>
 <g transform="translate(20 116)"><g class="fade" style="animation-delay: 340ms"><circle cx="5" cy="6" r="5" fill="#3178c6"/><text x="16" y="11" class="label">TypeScript <tspan class="secondary">9.5%</tspan></text></g></g>
